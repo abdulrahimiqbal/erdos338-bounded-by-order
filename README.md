@@ -1,5 +1,9 @@
 # Erdős Problem #338 (`bounded_by_order`) — Lean 4 + Mathlib Formalization
 
+[![Palomar Mechanical Preflight](https://github.com/abdulrahimiqbal/erdos338-bounded-by-order/actions/workflows/palomar-preflight.yml/badge.svg)](https://github.com/abdulrahimiqbal/erdos338-bounded-by-order/actions/workflows/palomar-preflight.yml)
+[![Palomar Registry](https://img.shields.io/badge/Palomar_Registry-PALOMAR--2026--12--16--000018-047857)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000018&version=1)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 Complete, self-contained **Lean 4 + Mathlib** proof of the boundedness question of Erdős and Graham on restricted order of additive bases ([`erdosproblems.com/338`](https://www.erdosproblems.com/338); `Erdos338.erdos_338.variants.bounded_by_order` in [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/338.lean)), together with Conjecture 1 of Hegyvári, Hennecart, and Plagne (2007) and explicit lower bounds $f(3) \ge 7$ and $f(4) \ge 16$ (improving upon the Hegyvári–Hennecart–Plagne 2007 bounds $4$ and $7$ and Patrick White's July 2026 working report bound $6$ at $h=3$; broader literature-wide priority beyond these cited benchmarks is not claimed).
 
 ## Compared Theorems (`Challenge.lean` / `Solution.lean`)
