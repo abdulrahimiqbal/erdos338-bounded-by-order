@@ -1,5 +1,7 @@
 # Erdős Problem #338 (`bounded_by_order`) — Lean 4 + Mathlib Formalization
 
+> **Rolu Labs Research** · Formal Mathematics Catalog: [rolulabs.xyz/research/formal-math](https://rolulabs.xyz/research/formal-math) · Merged upstream: [`google-deepmind/formal-conjectures#10456`](https://github.com/google-deepmind/formal-conjectures/pull/10456)
+
 [![Palomar Mechanical Preflight](https://github.com/abdulrahimiqbal/erdos338-bounded-by-order/actions/workflows/palomar-preflight.yml/badge.svg)](https://github.com/abdulrahimiqbal/erdos338-bounded-by-order/actions/workflows/palomar-preflight.yml)
 [![Palomar Registry](https://img.shields.io/badge/Palomar_Registry-PALOMAR--2026--12--16--000018-047857)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000018&version=1)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
